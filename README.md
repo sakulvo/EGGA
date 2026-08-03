@@ -26,7 +26,7 @@ python -m pytest
 
 ## Research paper
 
-[Stateful Graph Architectures for LLM-Based Agentic Workflows: A Prototype-Based Design Analysis (PDF)](https://github.com/sakulvo/EGGA/blob/main/paper/Lukas_Vogel_Stateful_Graph_Architectures_Final.pdf)
+[Stateful Graph Architectures for LLM-Based Agentic Workflows: A Prototype-Based Design Analysis (PDF)](https://github.com/lukasvogel-tum/EGGA/blob/main/paper/Lukas_Vogel_Stateful_Graph_Architectures_Final.pdf)
 
 ## Non-goals
 
