@@ -24,6 +24,10 @@ The example runs a deterministic software-maintenance workflow. The `impact_anal
 python -m pytest
 ```
 
+## Research paper
+
+[Stateful Graph Architectures for LLM-Based Agentic Workflows: A Prototype-Based Design Analysis (PDF)](https://github.com/sakulvo/EGGA/blob/main/paper/Lukas_Vogel_Stateful_Graph_Architectures_Final.pdf)
+
 ## Non-goals
 
 EGGA is intentionally synchronous, in-memory, and single-process. It does not include persistence, a web server, async execution, real LLM API calls, or an external graph framework.
